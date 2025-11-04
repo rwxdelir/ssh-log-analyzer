@@ -1,0 +1,9 @@
+# Ignore local test logs
+sample.log
+*.log
+*.csv 
+
+# Ignore output directories 
+out/ 
+export/
+tmp/
